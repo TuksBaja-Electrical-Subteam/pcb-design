@@ -1181,7 +1181,7 @@
 	)
 	(rectangle
 		(start 15.24 111.76)
-		(end 74.93 161.29)
+		(end 96.52 181.61)
 		(stroke
 			(width 0.508)
 			(type dash)
@@ -1192,8 +1192,8 @@
 		(uuid "3845cddf-d823-4e35-958a-7d841d30cc03")
 	)
 	(rectangle
-		(start 109.22 111.76)
-		(end 144.78 162.56)
+		(start 123.19 83.82)
+		(end 166.37 133.35)
 		(stroke
 			(width 0.508)
 			(type dash)
@@ -1204,8 +1204,8 @@
 		(uuid "77a6da9e-48b5-4ca2-9c11-3e9835683343")
 	)
 	(rectangle
-		(start 15.24 54.61)
-		(end 74.93 102.87)
+		(start 15.24 43.18)
+		(end 85.09 102.87)
 		(stroke
 			(width 0.508)
 			(type dash)
@@ -1217,7 +1217,7 @@
 	)
 	(text "Power Supply"
 		(exclude_from_sim no)
-		(at 24.384 51.054 0)
+		(at 24.638 39.37 0)
 		(effects
 			(font
 				(size 1.905 1.905)
@@ -1237,7 +1237,7 @@
 	)
 	(text "Wheel Sensors"
 		(exclude_from_sim no)
-		(at 119.126 108.458 0)
+		(at 140.716 80.518 0)
 		(effects
 			(font
 				(size 1.905 1.905)
@@ -1245,9 +1245,617 @@
 		)
 		(uuid "51d3d904-e142-423f-9782-cbb7236ba247")
 	)
+	(junction
+		(at 133.35 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "059046fc-4a5e-4ca9-8911-0ec83fb46a6c")
+	)
+	(junction
+		(at 133.35 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "07bdd6a5-fbaf-4d65-93f6-e9e942e5d9fa")
+	)
+	(junction
+		(at 46.99 100.33)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1e1238da-af2c-4da8-b644-d906d7c2e050")
+	)
+	(junction
+		(at 133.35 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "993c312f-3950-49d2-b997-2bdef38ae8c9")
+	)
+	(junction
+		(at 46.99 59.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a66ff5e4-29db-4eb9-8acf-a98f397a5086")
+	)
+	(junction
+		(at 137.16 87.63)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b9d73426-5e13-4a8e-9ade-8b966d7ef351")
+	)
+	(junction
+		(at 137.16 110.49)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c75ba792-0679-4d8b-83dd-27c401ceaa22")
+	)
+	(junction
+		(at 137.16 99.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "dcf0b5cd-5adb-4cfa-aeb0-8803006765b8")
+	)
+	(wire
+		(pts
+			(xy 29.21 59.69) (xy 46.99 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02a253d7-c449-4e83-92a9-1e55d8cac048")
+	)
+	(wire
+		(pts
+			(xy 46.99 93.98) (xy 46.99 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05fd5591-2d33-434e-8069-384060de74df")
+	)
+	(wire
+		(pts
+			(xy 127 115.57) (xy 140.97 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "063b6eb1-2e8b-48a2-855e-9dca6bb4e1b5")
+	)
+	(wire
+		(pts
+			(xy 127 104.14) (xy 140.97 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10db8923-138e-40f6-b663-0d48887ea6c0")
+	)
+	(wire
+		(pts
+			(xy 137.16 99.06) (xy 137.16 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "151f88d5-ff43-4dc9-b84e-7f5d14020ba3")
+	)
+	(wire
+		(pts
+			(xy 133.35 101.6) (xy 133.35 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d6938ce-5202-4f20-b7ec-f4c78f8959f6")
+	)
+	(wire
+		(pts
+			(xy 140.97 113.03) (xy 133.35 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ee61b44-0493-4f08-aede-98ee9ee16f2f")
+	)
+	(wire
+		(pts
+			(xy 58.42 83.82) (xy 66.04 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "312e3488-1b98-4d38-aca1-ca8f9e2d1310")
+	)
+	(wire
+		(pts
+			(xy 29.21 76.2) (xy 33.02 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31aea7c2-77c5-4e4e-b670-b84372f5ae50")
+	)
+	(wire
+		(pts
+			(xy 26.67 152.4) (xy 38.1 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3cf9ff0e-120a-4ad4-9af8-5dbc60385c3d")
+	)
+	(wire
+		(pts
+			(xy 26.67 149.86) (xy 38.1 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e6f0552-7990-4fa0-8408-6dd34a72deaf")
+	)
+	(wire
+		(pts
+			(xy 26.67 162.56) (xy 38.1 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4100f5d2-4b21-46b8-a4e9-702763a7007a")
+	)
+	(wire
+		(pts
+			(xy 133.35 101.6) (xy 133.35 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "423ea82d-bf6d-4270-ad7e-9db5e50d0bbd")
+	)
+	(wire
+		(pts
+			(xy 46.99 100.33) (xy 60.96 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42e21cde-27d2-4008-a577-90c9cd992c04")
+	)
+	(wire
+		(pts
+			(xy 29.21 83.82) (xy 33.02 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e92806f-f916-4760-bc64-73dbc9825f0c")
+	)
+	(wire
+		(pts
+			(xy 46.99 100.33) (xy 40.64 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5610b9ad-015b-4376-8610-cbfd00be7ae4")
+	)
+	(wire
+		(pts
+			(xy 137.16 99.06) (xy 140.97 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5dd3bbd8-e1a9-473a-b543-f095a419d5e4")
+	)
+	(wire
+		(pts
+			(xy 40.64 100.33) (xy 40.64 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5fe4427e-0bdc-400f-b083-6e16500c6310")
+	)
+	(wire
+		(pts
+			(xy 26.67 157.48) (xy 38.1 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "621faa25-648b-445d-81cd-110ba920bada")
+	)
+	(wire
+		(pts
+			(xy 137.16 87.63) (xy 140.97 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7bfb5003-95df-4723-9bb5-2b07845f2b7b")
+	)
+	(wire
+		(pts
+			(xy 140.97 124.46) (xy 133.35 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f2e32a9-632f-4cc1-925e-7ff892f902d9")
+	)
+	(wire
+		(pts
+			(xy 137.16 121.92) (xy 137.16 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "861a7134-aa1d-4b71-ac60-df1f49d3dde0")
+	)
+	(wire
+		(pts
+			(xy 46.99 96.52) (xy 46.99 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89f94547-459a-4831-a1db-440274fce8bf")
+	)
+	(wire
+		(pts
+			(xy 127 127) (xy 140.97 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ee58838-5f74-4e55-97b0-886bc31df73b")
+	)
+	(wire
+		(pts
+			(xy 140.97 101.6) (xy 133.35 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8fbe801a-656f-4e7b-b2c6-c74072f5ba14")
+	)
+	(wire
+		(pts
+			(xy 132.08 87.63) (xy 137.16 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91d66adf-1073-4e8f-80b6-dfcd465fc1f0")
+	)
+	(wire
+		(pts
+			(xy 128.27 90.17) (xy 133.35 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97032b41-2c98-4201-b024-91de9c469eb7")
+	)
+	(wire
+		(pts
+			(xy 26.67 154.94) (xy 38.1 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "970bfe64-05cb-416e-abc5-9807e5173c1f")
+	)
+	(wire
+		(pts
+			(xy 137.16 110.49) (xy 137.16 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a15fd6c-91d2-4ed9-b9ca-1c0b4cfb02a7")
+	)
+	(wire
+		(pts
+			(xy 60.96 68.58) (xy 66.04 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e068faf-b10e-4bff-bf50-f789d55754bf")
+	)
+	(wire
+		(pts
+			(xy 127 92.71) (xy 140.97 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a1e97c26-53e5-4a5e-8d34-290f7b2320a1")
+	)
+	(wire
+		(pts
+			(xy 133.35 113.03) (xy 133.35 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b41ff8d0-0a0c-4f81-ac27-5b0e85947a1f")
+	)
+	(wire
+		(pts
+			(xy 40.64 68.58) (xy 29.21 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c16d4db5-5efa-4c3c-9c58-a9398136cb17")
+	)
+	(wire
+		(pts
+			(xy 137.16 110.49) (xy 140.97 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c21450ac-9f20-4d8e-904c-079ae0c57dbf")
+	)
+	(wire
+		(pts
+			(xy 133.35 90.17) (xy 140.97 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c49982ce-e184-4afb-a2f1-19b1f457f69d")
+	)
+	(wire
+		(pts
+			(xy 60.96 100.33) (xy 60.96 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce79491f-053b-4ffc-abfa-afebafcc2d5e")
+	)
+	(wire
+		(pts
+			(xy 140.97 121.92) (xy 137.16 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db5f5f37-879d-4176-b6f5-f660873f84fa")
+	)
+	(wire
+		(pts
+			(xy 46.99 59.69) (xy 66.04 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db97eb08-a4b1-4283-98a6-442fb3600733")
+	)
+	(wire
+		(pts
+			(xy 26.67 160.02) (xy 38.1 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0060c4d-bb4b-4d2a-aa48-b622e5c39587")
+	)
+	(wire
+		(pts
+			(xy 58.42 76.2) (xy 66.04 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec71b0ae-96c7-4785-8590-6fbfaf75f36f")
+	)
+	(label "FL_OUT"
+		(at 127 92.71 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "244db677-ca6c-438a-a791-91721417eec0")
+	)
+	(label "RL_OUT"
+		(at 127 115.57 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "247faab6-543d-4114-8dff-ba6a2fec49d7")
+	)
+	(label "ESP_GND"
+		(at 33.02 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "33dc2a78-86ae-4738-adff-aabbb641240a")
+	)
+	(label "WS_GND"
+		(at 128.27 90.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5b76814d-5b6f-4de2-97dd-686acd91aa07")
+	)
+	(label "ESP_VIN"
+		(at 33.02 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5c3b12ea-3e72-45d5-8b39-235afccb57a8")
+	)
+	(label "FR_OUT"
+		(at 26.67 152.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5d95156c-5af7-47bf-8842-17e663e4e079")
+	)
+	(label "RR_OUT"
+		(at 127 127 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6626c022-2974-42f6-91ea-4e3e79f1db44")
+	)
+	(label "WS_VIN"
+		(at 58.42 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6a7a906d-1731-4d1e-8c27-290430303aa6")
+	)
+	(label "RR_OUT"
+		(at 26.67 157.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "78e88bfd-e8ea-478e-9f78-0c58395932b1")
+	)
+	(label "WS_GND"
+		(at 58.42 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7b30ff9c-6235-4e89-9a59-6e7f7b866d86")
+	)
+	(label "FL_OUT"
+		(at 26.67 149.86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8174d0ae-050e-42ac-873a-5807bf2bccb7")
+	)
+	(label "ESP_GND"
+		(at 26.67 160.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "856e8b54-8fd4-4204-abae-2d4164f85207")
+	)
+	(label "RL_OUT"
+		(at 26.67 154.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9c967ce3-4ddf-4457-921a-b30a5837bf99")
+	)
+	(label "FR_OUT"
+		(at 127 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b5702e67-1cbc-42b9-9b3b-478394738595")
+	)
+	(label "WS_VIN"
+		(at 132.08 87.63 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d98b6b41-eeeb-444e-8439-2092dbaf7439")
+	)
+	(label "ESP_VIN"
+		(at 26.67 162.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e0041a6e-64ed-43a3-a8e3-6270eb702eab")
+	)
 	(symbol
 		(lib_id "Connector:Conn_01x01_Pin")
-		(at 60.96 72.39 0)
+		(at 24.13 59.69 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1257,8 +1865,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0365cd95-7860-4622-bd9a-349c4a2bbc76")
-		(property "Reference" "VIN"
-			(at 61.595 67.31 0)
+		(property "Reference" "VIN1"
+			(at 24.765 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1268,7 +1876,7 @@
 			)
 		)
 		(property "Value" "Conn_01x01_Pin"
-			(at 61.595 69.85 0)
+			(at 24.765 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1277,8 +1885,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 60.96 72.39 0)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+			(at 24.13 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1289,7 +1897,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 60.96 72.39 0)
+			(at 24.13 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1300,7 +1908,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 60.96 72.39 0)
+			(at 24.13 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1316,7 +1924,7 @@
 		(instances
 			(project "TuksBaja Electrical System"
 				(path "/32101482-20ad-4a29-9fb3-a9077501af62"
-					(reference "VIN")
+					(reference "VIN1")
 					(unit 1)
 				)
 			)
@@ -1324,7 +1932,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x15")
-		(at 57.15 135.89 0)
+		(at 77.47 144.78 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1334,8 +1942,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0b70c83a-fcf3-4c22-ae8c-01e6efbd72f4")
-		(property "Reference" "ESP_RIGHT"
-			(at 59.69 134.6199 0)
+		(property "Reference" "ESP_RIGHT1"
+			(at 80.01 143.5099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1346,7 +1954,7 @@
 			)
 		)
 		(property "Value" "Conn_01x15"
-			(at 59.69 137.1599 0)
+			(at 80.01 146.0499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1356,8 +1964,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 57.15 135.89 0)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x15_P2.54mm_Vertical"
+			(at 77.47 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1368,7 +1976,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 57.15 135.89 0)
+			(at 77.47 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1379,7 +1987,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x15, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 57.15 135.89 0)
+			(at 77.47 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1437,7 +2045,7 @@
 		(instances
 			(project "TuksBaja Electrical System"
 				(path "/32101482-20ad-4a29-9fb3-a9077501af62"
-					(reference "ESP_RIGHT")
+					(reference "ESP_RIGHT1")
 					(unit 1)
 				)
 			)
@@ -1445,7 +2053,8 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x01_Pin")
-		(at 60.96 88.9 0)
+		(at 71.12 68.58 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1454,9 +2063,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "276e5270-0e38-43e7-9d25-13aff9c8f76c")
-		(property "Reference" "OUT_GND"
-			(at 61.595 83.82 0)
+		(uuid "1c79662a-dfa1-4c96-be01-8af9478321c1")
+		(property "Reference" "IN_GND2"
+			(at 70.485 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1466,7 +2075,7 @@
 			)
 		)
 		(property "Value" "Conn_01x01_Pin"
-			(at 61.595 86.36 0)
+			(at 70.485 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1475,8 +2084,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 60.96 88.9 0)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+			(at 71.12 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1487,7 +2096,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 60.96 88.9 0)
+			(at 71.12 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1498,7 +2107,162 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 60.96 88.9 0)
+			(at 71.12 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0cd6d387-61b7-4935-a2c0-56a1ce5b896b")
+		)
+		(instances
+			(project "TuksBaja Electrical System"
+				(path "/32101482-20ad-4a29-9fb3-a9077501af62"
+					(reference "IN_GND2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x01_Pin")
+		(at 71.12 83.82 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1da381eb-3f14-4528-8019-4c642c12af2a")
+		(property "Reference" "VOUT2"
+			(at 70.485 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x01_Pin"
+			(at 70.485 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+			(at 71.12 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 71.12 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated"
+			(at 71.12 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "260a7615-177a-4d34-b0ff-a40df7584bf2")
+		)
+		(instances
+			(project "TuksBaja Electrical System"
+				(path "/32101482-20ad-4a29-9fb3-a9077501af62"
+					(reference "VOUT2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x01_Pin")
+		(at 24.13 76.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "276e5270-0e38-43e7-9d25-13aff9c8f76c")
+		(property "Reference" "OUT_GND1"
+			(at 24.765 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x01_Pin"
+			(at 24.765 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+			(at 24.13 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 24.13 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated"
+			(at 24.13 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1514,7 +2278,7 @@
 		(instances
 			(project "TuksBaja Electrical System"
 				(path "/32101482-20ad-4a29-9fb3-a9077501af62"
-					(reference "OUT_GND")
+					(reference "OUT_GND1")
 					(unit 1)
 				)
 			)
@@ -1522,7 +2286,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
-		(at 19.05 58.42 0)
+		(at 22.86 48.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1533,7 +2297,7 @@
 		(fields_autoplaced yes)
 		(uuid "36769f23-fd98-4ece-957a-1ed55baff00b")
 		(property "Reference" "BUCK_1"
-			(at 21.59 57.1499 0)
+			(at 25.4 46.9899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1544,7 +2308,7 @@
 			)
 		)
 		(property "Value" "MountingHole"
-			(at 21.59 59.6899 0)
+			(at 25.4 49.5299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1554,8 +2318,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 19.05 58.42 0)
+		(property "Footprint" "Converter_DCDC:Converter_DCDC_RECOM_R-78HB-0.5L_THT"
+			(at 22.86 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1566,7 +2330,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 19.05 58.42 0)
+			(at 22.86 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1577,7 +2341,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 19.05 58.42 0)
+			(at 22.86 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1598,7 +2362,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x03")
-		(at 124.46 140.97 0)
+		(at 146.05 113.03 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1608,8 +2372,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "551a2a3b-430d-4221-85cb-412f05f82976")
-		(property "Reference" "RL_WS"
-			(at 127 139.6999 0)
+		(property "Reference" "RL_WS1"
+			(at 148.59 111.7599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1620,7 +2384,7 @@
 			)
 		)
 		(property "Value" "Conn_01x03"
-			(at 127 142.2399 0)
+			(at 148.59 114.2999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1630,8 +2394,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 124.46 140.97 0)
+		(property "Footprint" "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical"
+			(at 146.05 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1642,7 +2406,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 124.46 140.97 0)
+			(at 146.05 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1653,7 +2417,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 124.46 140.97 0)
+			(at 146.05 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1675,46 +2439,48 @@
 		(instances
 			(project "TuksBaja Electrical System"
 				(path "/32101482-20ad-4a29-9fb3-a9077501af62"
-					(reference "RL_WS")
+					(reference "RL_WS1")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x01_Pin")
-		(at 60.96 81.28 0)
+		(lib_id "Mechanical:MountingHole")
+		(at 93.98 86.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "69871156-d83c-483b-95c4-007a93849366")
-		(property "Reference" "IN_GND"
-			(at 61.595 76.2 0)
+		(uuid "63ffb0ac-298a-4985-adeb-10f886ce6bf5")
+		(property "Reference" "TOP_R1"
+			(at 96.52 85.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x01_Pin"
-			(at 61.595 78.74 0)
+		(property "Value" "MountingHole"
+			(at 96.52 87.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 60.96 81.28 0)
+		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2_DIN965_Pad_TopBottom"
+			(at 93.98 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1725,7 +2491,81 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 60.96 81.28 0)
+			(at 93.98 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 93.98 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "TuksBaja Electrical System"
+				(path "/32101482-20ad-4a29-9fb3-a9077501af62"
+					(reference "TOP_R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x01_Pin")
+		(at 24.13 68.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "69871156-d83c-483b-95c4-007a93849366")
+		(property "Reference" "IN_GND1"
+			(at 24.765 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x01_Pin"
+			(at 24.765 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+			(at 24.13 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 24.13 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1736,7 +2576,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 60.96 81.28 0)
+			(at 24.13 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1752,7 +2592,7 @@
 		(instances
 			(project "TuksBaja Electrical System"
 				(path "/32101482-20ad-4a29-9fb3-a9077501af62"
-					(reference "IN_GND")
+					(reference "IN_GND1")
 					(unit 1)
 				)
 			)
@@ -1760,7 +2600,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x03")
-		(at 124.46 118.11 0)
+		(at 146.05 90.17 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1770,8 +2610,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8d2fdf8f-f197-4ef4-9ffe-bcc3c0b1307a")
-		(property "Reference" "FL_WS"
-			(at 127 116.8399 0)
+		(property "Reference" "FL_WS1"
+			(at 148.59 88.8999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1782,7 +2622,7 @@
 			)
 		)
 		(property "Value" "Conn_01x03"
-			(at 127 119.3799 0)
+			(at 148.59 91.4399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1792,8 +2632,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 124.46 118.11 0)
+		(property "Footprint" "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical"
+			(at 146.05 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1804,7 +2644,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 124.46 118.11 0)
+			(at 146.05 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1815,7 +2655,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 124.46 118.11 0)
+			(at 146.05 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1837,7 +2677,7 @@
 		(instances
 			(project "TuksBaja Electrical System"
 				(path "/32101482-20ad-4a29-9fb3-a9077501af62"
-					(reference "FL_WS")
+					(reference "FL_WS1")
 					(unit 1)
 				)
 			)
@@ -1845,7 +2685,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Screw_Terminal_01x02")
-		(at 21.59 68.58 0)
+		(at 52.07 93.98 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1855,8 +2695,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8fb8d6ae-9286-45e7-a9e9-33944c22dbc7")
-		(property "Reference" "Battery_Terminal"
-			(at 24.13 68.5799 0)
+		(property "Reference" "Battery_Terminal1"
+			(at 54.61 93.9799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1867,7 +2707,7 @@
 			)
 		)
 		(property "Value" "Screw_Terminal_01x02"
-			(at 24.13 71.1199 0)
+			(at 54.61 96.5199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1877,8 +2717,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 21.59 68.58 0)
+		(property "Footprint" "TerminalBlock:TerminalBlock_MaiXu_MX126-5.0-02P_1x02_P5.00mm"
+			(at 52.07 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1889,7 +2729,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 21.59 68.58 0)
+			(at 52.07 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1900,7 +2740,7 @@
 			)
 		)
 		(property "Description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 21.59 68.58 0)
+			(at 52.07 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1919,26 +2759,26 @@
 		(instances
 			(project "TuksBaja Electrical System"
 				(path "/32101482-20ad-4a29-9fb3-a9077501af62"
-					(reference "Battery_Terminal")
+					(reference "Battery_Terminal1")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x15")
-		(at 22.86 135.89 0)
+		(lib_id "Mechanical:MountingHole")
+		(at 93.98 78.74 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "c029d06b-46de-49a4-9011-ec9c5aa79620")
-		(property "Reference" "ESP_LEFT"
-			(at 25.4 134.6199 0)
+		(uuid "96236b1d-9cb9-40fa-917d-9697cf3c7d3e")
+		(property "Reference" "TOP_L1"
+			(at 96.52 77.4699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1948,8 +2788,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x15"
-			(at 25.4 137.1599 0)
+		(property "Value" "MountingHole"
+			(at 96.52 80.0099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1959,8 +2799,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 22.86 135.89 0)
+		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2_DIN965_Pad_TopBottom"
+			(at 93.98 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1971,7 +2811,239 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 22.86 135.89 0)
+			(at 93.98 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 93.98 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "TuksBaja Electrical System"
+				(path "/32101482-20ad-4a29-9fb3-a9077501af62"
+					(reference "TOP_L1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x01_Pin")
+		(at 71.12 59.69 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ad86445e-1e2e-485c-82ef-c93b67b4e9c8")
+		(property "Reference" "VIN2"
+			(at 70.485 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x01_Pin"
+			(at 70.485 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+			(at 71.12 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 71.12 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated"
+			(at 71.12 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "36fb7673-b181-448b-a701-054ace15de7f")
+		)
+		(instances
+			(project "TuksBaja Electrical System"
+				(path "/32101482-20ad-4a29-9fb3-a9077501af62"
+					(reference "VIN2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x01_Pin")
+		(at 71.12 76.2 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "beaf91c7-a1b7-4a3e-b573-52541eb4caa5")
+		(property "Reference" "OUT_GND2"
+			(at 70.485 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x01_Pin"
+			(at 70.485 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+			(at 71.12 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 71.12 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated"
+			(at 71.12 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4096b30e-32df-409a-8118-270db9e1f7e5")
+		)
+		(instances
+			(project "TuksBaja Electrical System"
+				(path "/32101482-20ad-4a29-9fb3-a9077501af62"
+					(reference "OUT_GND2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x15")
+		(at 43.18 144.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c029d06b-46de-49a4-9011-ec9c5aa79620")
+		(property "Reference" "ESP_LEFT1"
+			(at 45.72 143.5099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x15"
+			(at 45.72 146.0499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x15_P2.54mm_Vertical"
+			(at 43.18 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 43.18 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1982,7 +3054,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x15, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 22.86 135.89 0)
+			(at 43.18 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2040,7 +3112,7 @@
 		(instances
 			(project "TuksBaja Electrical System"
 				(path "/32101482-20ad-4a29-9fb3-a9077501af62"
-					(reference "ESP_LEFT")
+					(reference "ESP_LEFT1")
 					(unit 1)
 				)
 			)
@@ -2048,7 +3120,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
-		(at 54.61 58.42 0)
+		(at 57.15 48.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2059,7 +3131,7 @@
 		(fields_autoplaced yes)
 		(uuid "c4f62c11-1928-4270-a5ef-b313e85d2828")
 		(property "Reference" "BUCK_2"
-			(at 57.15 57.1499 0)
+			(at 59.69 46.9899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2070,7 +3142,7 @@
 			)
 		)
 		(property "Value" "MountingHole"
-			(at 57.15 59.6899 0)
+			(at 59.69 49.5299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2080,8 +3152,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 54.61 58.42 0)
+		(property "Footprint" "Converter_DCDC:Converter_DCDC_RECOM_R-78HB-0.5L_THT"
+			(at 57.15 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2092,7 +3164,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 54.61 58.42 0)
+			(at 57.15 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2103,7 +3175,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 54.61 58.42 0)
+			(at 57.15 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2123,19 +3195,19 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x03")
-		(at 124.46 152.4 0)
+		(lib_id "Mechanical:MountingHole")
+		(at 93.98 101.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "e8148816-a6d8-486a-a31a-7496d1271e3d")
-		(property "Reference" "RR_WS"
-			(at 127 151.1299 0)
+		(uuid "e24f1e71-8bbf-4af3-975b-f4b10bbb87c2")
+		(property "Reference" "BTM_R1"
+			(at 96.52 100.3299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2145,8 +3217,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x03"
-			(at 127 153.6699 0)
+		(property "Value" "MountingHole"
+			(at 96.52 102.8699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2156,8 +3228,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 124.46 152.4 0)
+		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2_DIN965_Pad_TopBottom"
+			(at 93.98 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2168,7 +3240,159 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 124.46 152.4 0)
+			(at 93.98 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 93.98 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "TuksBaja Electrical System"
+				(path "/32101482-20ad-4a29-9fb3-a9077501af62"
+					(reference "BTM_R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 93.98 93.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e77a0e9a-2eea-4e00-978b-77889affe070")
+		(property "Reference" "BTM_L1"
+			(at 96.52 92.7099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 96.52 95.2499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2_DIN965_Pad_TopBottom"
+			(at 93.98 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 93.98 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 93.98 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "TuksBaja Electrical System"
+				(path "/32101482-20ad-4a29-9fb3-a9077501af62"
+					(reference "BTM_L1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 146.05 124.46 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e8148816-a6d8-486a-a31a-7496d1271e3d")
+		(property "Reference" "RR_WS1"
+			(at 148.59 123.1899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x03"
+			(at 148.59 125.7299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical"
+			(at 146.05 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 146.05 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2179,7 +3403,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 124.46 152.4 0)
+			(at 146.05 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2201,7 +3425,7 @@
 		(instances
 			(project "TuksBaja Electrical System"
 				(path "/32101482-20ad-4a29-9fb3-a9077501af62"
-					(reference "RR_WS")
+					(reference "RR_WS1")
 					(unit 1)
 				)
 			)
@@ -2209,7 +3433,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x01_Pin")
-		(at 60.96 96.52 0)
+		(at 24.13 83.82 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2219,8 +3443,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ed7fce5a-7301-4260-99d2-303b21787424")
-		(property "Reference" "VOUT"
-			(at 61.595 91.44 0)
+		(property "Reference" "VOUT1"
+			(at 24.765 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2230,7 +3454,7 @@
 			)
 		)
 		(property "Value" "Conn_01x01_Pin"
-			(at 61.595 93.98 0)
+			(at 24.765 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2239,8 +3463,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 60.96 96.52 0)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+			(at 24.13 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2251,7 +3475,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 60.96 96.52 0)
+			(at 24.13 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2262,7 +3486,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 60.96 96.52 0)
+			(at 24.13 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2278,7 +3502,7 @@
 		(instances
 			(project "TuksBaja Electrical System"
 				(path "/32101482-20ad-4a29-9fb3-a9077501af62"
-					(reference "VOUT")
+					(reference "VOUT1")
 					(unit 1)
 				)
 			)
@@ -2286,7 +3510,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x03")
-		(at 124.46 129.54 0)
+		(at 146.05 101.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2296,8 +3520,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f99a742d-a3ca-4b34-9d0c-894290c9be3c")
-		(property "Reference" "FR_WS"
-			(at 127 128.2699 0)
+		(property "Reference" "FR_WS1"
+			(at 148.59 100.3299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2308,7 +3532,7 @@
 			)
 		)
 		(property "Value" "Conn_01x03"
-			(at 127 130.8099 0)
+			(at 148.59 102.8699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2318,8 +3542,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 124.46 129.54 0)
+		(property "Footprint" "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical"
+			(at 146.05 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2330,7 +3554,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 124.46 129.54 0)
+			(at 146.05 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2341,7 +3565,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 124.46 129.54 0)
+			(at 146.05 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2363,7 +3587,7 @@
 		(instances
 			(project "TuksBaja Electrical System"
 				(path "/32101482-20ad-4a29-9fb3-a9077501af62"
-					(reference "FR_WS")
+					(reference "FR_WS1")
 					(unit 1)
 				)
 			)
