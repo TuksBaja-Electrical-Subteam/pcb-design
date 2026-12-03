@@ -172,6 +172,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -183,6 +184,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -194,6 +196,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -670,7 +673,7 @@
         "uuid": "32101482-20ad-4a29-9fb3-a9077501af62"
       }
     ],
-    "used_designators": "#PWR1-22,BTM_L1,BTM_R1,BUCK_3-6,Battery_Terminal1,C1-6,Cin4,Cout1,D1-2,ESP_LEFT1,ESP_RIGHT1,F1,FL_WS1,FR_WS1,H1-2,IN_GND1-2,J1-5,L1-2,OUT_GND1-2,R1-11,RL_WS1,RR_WS1,TOP_L1-3,TOP_R1,U1,VIN1-2,VOUT1-2",
+    "used_designators": "#PWR1-25,BTM_L1,BTM_R1,BUCK_3-6,Battery_Terminal1,C1-7,Cboot1,Cin4,Cin_LDO1,Cinx1,Cout1,Cout_LDO1,D1-2,ESP_LEFT1,ESP_RIGHT1,F1,FL_WS1,FR_WS1,Fuse1,H1-2,IN_GND1-2,J1-5,L1-2,LCD_Connector1,LDO1,OUT_GND1-2,R1-11,RL_WS1,RR_WS1,Rfbb1,Rfbt1,TOP_L1-3,TOP_R1,U1,VIN1-2,VOUT1-2,buck1,schmitt_decouple1,schmitt_inverter1",
     "variants": []
   },
   "sheets": [

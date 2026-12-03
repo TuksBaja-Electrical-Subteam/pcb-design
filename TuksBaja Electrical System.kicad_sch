@@ -1195,6 +1195,396 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector_Generic:Conn_02x05_Top_Bottom"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 1.27 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_02x05_Top_Bottom"
+				(at 1.27 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, double row, 02x05, top/bottom pin numbering scheme (row 1: 1...pins_per_row, row2: pins_per_row+1 ... num_pins), script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_2x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_02x05_Top_Bottom_1_1"
+				(rectangle
+					(start -1.27 6.35)
+					(end 3.81 -6.35)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 5.207)
+					(end 0 4.953)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 5.207)
+					(end 2.54 4.953)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 2.667)
+					(end 2.54 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 0.127)
+					(end 2.54 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 -2.413)
+					(end 2.54 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 -4.953)
+					(end 2.54 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 5.08 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 5.08 180)
+					(length 3.81)
+					(name "Pin_6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 2.54 180)
+					(length 3.81)
+					(name "Pin_7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 3.81)
+					(name "Pin_8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -2.54 180)
+					(length 3.81)
+					(name "Pin_9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -5.08 180)
+					(length 3.81)
+					(name "Pin_10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -3288,9 +3678,19 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "ESP Mounting"
+	(text "Display Connector"
 		(exclude_from_sim no)
-		(at 114.554 65.786 0)
+		(at 191.516 79.248 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "365a3144-ecd0-4155-9f02-a9d64b2710c4")
+	)
+	(text "ESP Mounting\n(33ohm resistors dampen ringing)"
+		(exclude_from_sim no)
+		(at 125.73 62.23 0)
 		(effects
 			(font
 				(size 1.778 1.778)
@@ -3614,6 +4014,12 @@
 		(color 0 0 0 0)
 		(uuid "fd68b10c-8d6b-49ef-bcd9-da1e1078ee07")
 	)
+	(junction
+		(at 240.03 124.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fec4b0bc-9f0a-4fbe-9465-e301a1fc48c8")
+	)
 	(wire
 		(pts
 			(xy 215.9 44.45) (xy 215.9 54.61)
@@ -3686,13 +4092,13 @@
 	)
 	(wire
 		(pts
-			(xy 234.95 138.43) (xy 240.03 138.43)
+			(xy 234.95 124.46) (xy 234.95 138.43)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0cf218d1-8800-4e5d-8472-4e91f0784346")
+		(uuid "0c4c6446-f76c-4453-a0b7-55e947a78086")
 	)
 	(wire
 		(pts
@@ -3766,6 +4172,26 @@
 	)
 	(wire
 		(pts
+			(xy 234.95 124.46) (xy 240.03 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19f0361a-9445-4428-b173-8320061eae22")
+	)
+	(wire
+		(pts
+			(xy 175.26 88.9) (xy 185.42 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1bb598b5-3e61-4c25-a076-9fca8479d828")
+	)
+	(wire
+		(pts
 			(xy 60.96 83.82) (xy 64.77 83.82)
 		)
 		(stroke
@@ -3793,6 +4219,26 @@
 			(type default)
 		)
 		(uuid "245d5c90-a5cf-452e-9fdb-eb2993fe3bb8")
+	)
+	(wire
+		(pts
+			(xy 198.12 88.9) (xy 201.93 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "24704c83-d696-44c0-9fe6-bd9028e7ec73")
+	)
+	(wire
+		(pts
+			(xy 120.65 71.12) (xy 130.81 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a29f133-4f84-4503-a74b-3f85a79bf987")
 	)
 	(wire
 		(pts
@@ -3826,6 +4272,16 @@
 	)
 	(wire
 		(pts
+			(xy 240.03 133.35) (xy 240.03 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e8de953-669b-4a3e-b460-4e2334a619a3")
+	)
+	(wire
+		(pts
 			(xy 26.67 158.75) (xy 34.29 158.75)
 		)
 		(stroke
@@ -3843,6 +4299,16 @@
 			(type default)
 		)
 		(uuid "2f6c9c9a-de49-4fba-a371-746f3607bb4a")
+	)
+	(wire
+		(pts
+			(xy 138.43 71.12) (xy 140.97 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "324e8734-b4d1-4336-81eb-128f5e10985e")
 	)
 	(wire
 		(pts
@@ -3956,7 +4422,7 @@
 	)
 	(wire
 		(pts
-			(xy 34.29 40.64) (xy 66.04 40.64)
+			(xy 63.5 40.64) (xy 66.04 40.64)
 		)
 		(stroke
 			(width 0)
@@ -4136,6 +4602,26 @@
 	)
 	(wire
 		(pts
+			(xy 198.12 91.44) (xy 201.93 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5216655c-b9e6-4d18-947b-c6935822ef05")
+	)
+	(wire
+		(pts
+			(xy 140.97 86.36) (xy 138.43 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54cd0b4b-9978-44a7-8ef1-0480bddadd7d")
+	)
+	(wire
+		(pts
 			(xy 177.8 153.67) (xy 177.8 154.94)
 		)
 		(stroke
@@ -4166,6 +4652,16 @@
 	)
 	(wire
 		(pts
+			(xy 130.81 96.52) (xy 140.97 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55f3876d-d0dd-40da-b6fd-dcf6b15d4478")
+	)
+	(wire
+		(pts
 			(xy 29.21 83.82) (xy 45.72 83.82)
 		)
 		(stroke
@@ -4193,6 +4689,26 @@
 			(type default)
 		)
 		(uuid "5dd3bbd8-e1a9-473a-b543-f095a419d5e4")
+	)
+	(wire
+		(pts
+			(xy 240.03 124.46) (xy 246.38 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "602e283b-b23b-45a7-9d17-216973a1fe86")
+	)
+	(wire
+		(pts
+			(xy 130.81 88.9) (xy 140.97 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "61aacf2b-440e-4a24-af3e-07a59f9f166e")
 	)
 	(wire
 		(pts
@@ -4246,6 +4762,36 @@
 	)
 	(wire
 		(pts
+			(xy 240.03 124.46) (xy 240.03 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7048bf29-36cf-4420-b616-ab76d008d6b5")
+	)
+	(wire
+		(pts
+			(xy 175.26 96.52) (xy 185.42 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "707a1c63-e8c6-49c1-8033-f046224ef8b5")
+	)
+	(wire
+		(pts
+			(xy 130.81 86.36) (xy 120.65 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "70c6c03a-1307-45f9-9229-826c11da4831")
+	)
+	(wire
+		(pts
 			(xy 125.73 138.43) (xy 125.73 139.7)
 		)
 		(stroke
@@ -4286,7 +4832,17 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 31.75) (xy 34.29 31.75)
+			(xy 130.81 104.14) (xy 140.97 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "775d1fc0-8eae-4f7f-bef4-a51ac31f8ee9")
+	)
+	(wire
+		(pts
+			(xy 33.02 31.75) (xy 63.5 31.75)
 		)
 		(stroke
 			(width 0)
@@ -4576,7 +5132,7 @@
 	)
 	(wire
 		(pts
-			(xy 34.29 31.75) (xy 34.29 40.64)
+			(xy 63.5 31.75) (xy 63.5 40.64)
 		)
 		(stroke
 			(width 0)
@@ -4616,6 +5172,16 @@
 	)
 	(wire
 		(pts
+			(xy 175.26 91.44) (xy 185.42 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6853249-0192-4ec3-8fc4-92796b636476")
+	)
+	(wire
+		(pts
 			(xy 228.6 24.13) (xy 228.6 34.29)
 		)
 		(stroke
@@ -4633,6 +5199,16 @@
 			(type default)
 		)
 		(uuid "aac88123-185a-4462-8094-f80e7423e47c")
+	)
+	(wire
+		(pts
+			(xy 138.43 86.36) (xy 138.43 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "acaf6c85-0b99-4eb7-94f6-2886fa8a7f0c")
 	)
 	(wire
 		(pts
@@ -4773,6 +5349,16 @@
 			(type default)
 		)
 		(uuid "ba9c469c-dbe2-47fa-b41d-b1a329396579")
+	)
+	(wire
+		(pts
+			(xy 130.81 85.09) (xy 130.81 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bdaaec57-41d5-46a3-a4ce-661736fdaf0f")
 	)
 	(wire
 		(pts
@@ -5036,6 +5622,16 @@
 	)
 	(wire
 		(pts
+			(xy 175.26 93.98) (xy 185.42 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb949c30-3274-4c4b-af74-0e774e1879cc")
+	)
+	(wire
+		(pts
 			(xy 165.1 143.51) (xy 179.07 143.51)
 		)
 		(stroke
@@ -5184,6 +5780,16 @@
 		)
 		(uuid "2e9ba5ed-195f-4d82-9dc5-d156057f2380")
 	)
+	(label "LCD_CS"
+		(at 175.26 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "33800a0d-1e2e-480d-98fa-c49d19280c76")
+	)
 	(label "FR_FILTERED"
 		(at 143.51 149.86 0)
 		(effects
@@ -5214,6 +5820,16 @@
 		)
 		(uuid "420dc376-5d79-4cfd-9308-0ca7be2c24ec")
 	)
+	(label "LCD_MOSI"
+		(at 120.65 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5651c9ae-f300-4d86-8437-4c7eb8dea4eb")
+	)
 	(label "WS_GND"
 		(at 60.96 181.61 180)
 		(effects
@@ -5234,6 +5850,16 @@
 		)
 		(uuid "5d95156c-5af7-47bf-8842-17e663e4e079")
 	)
+	(label "LCD_RST"
+		(at 130.81 96.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5f02931d-aeb0-44ca-9f1d-87db1f0eb662")
+	)
 	(label "RR_OUT"
 		(at 43.18 144.78 180)
 		(effects
@@ -5243,6 +5869,26 @@
 			(justify right bottom)
 		)
 		(uuid "6626c022-2974-42f6-91ea-4e3e79f1db44")
+	)
+	(label "LCD_SCLK"
+		(at 120.65 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "66910f3d-3394-460a-b0a8-fcc4bca57811")
+	)
+	(label "LCD_SCLK"
+		(at 175.26 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "69535e76-09f2-4299-b381-a36ebce8640c")
 	)
 	(label "RR_INVERTED"
 		(at 86.36 101.6 0)
@@ -5293,6 +5939,16 @@
 			(justify left bottom)
 		)
 		(uuid "86181566-8e57-4901-adfc-eed56fde9db7")
+	)
+	(label "LCD_RST"
+		(at 175.26 96.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9c273dd3-2159-46ee-90ec-eb28dfab5177")
 	)
 	(label "RL_INVERTED"
 		(at 86.36 99.06 0)
@@ -5354,6 +6010,16 @@
 		)
 		(uuid "a46636a0-0eca-4e18-b5ee-407340e5975b")
 	)
+	(label "ESP_GND"
+		(at 130.81 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ae1e7535-10af-4dba-ab76-1c220e96a279")
+	)
 	(label "FR_OUT"
 		(at 43.18 167.64 180)
 		(effects
@@ -5404,6 +6070,16 @@
 		)
 		(uuid "d0988592-d328-4887-83f4-85d2b868ef7e")
 	)
+	(label "LCD_CS"
+		(at 130.81 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d922631a-7f2a-470d-8a8d-3bab694d4a58")
+	)
 	(label "WS_VIN"
 		(at 41.91 190.5 180)
 		(effects
@@ -5433,6 +6109,16 @@
 			(justify left bottom)
 		)
 		(uuid "e98f671a-6497-469e-99f9-5a1e046ca377")
+	)
+	(label "LCD_MOSI"
+		(at 175.26 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ecdcd171-ebc1-4281-be93-4afa3ec94b50")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -5524,7 +6210,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0294b786-5b58-4e88-984e-8d9ddad460c2")
-		(property "Reference" "Cboot"
+		(property "Reference" "Cboot1"
 			(at 223.52 16.51 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5534,7 +6220,7 @@
 				)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100n 25V X7R"
 			(at 223.52 19.05 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5544,7 +6230,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 227.33 23.1648 0)
 			(hide yes)
 			(show_name no)
@@ -5586,15 +6272,15 @@
 		(instances
 			(project "TuksBaja Electrical System"
 				(path "/32101482-20ad-4a29-9fb3-a9077501af62"
-					(reference "Cboot")
+					(reference "Cboot1")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x15")
-		(at 127 88.9 0)
+		(lib_id "power:+5V")
+		(at 201.93 91.44 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5602,10 +6288,20 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0b70c83a-fcf3-4c22-ae8c-01e6efbd72f4")
-		(property "Reference" "ESP_RIGHT1"
-			(at 129.54 87.6299 0)
+		(uuid "055ff88b-7689-4eaa-a779-ddde50ac042d")
+		(property "Reference" "#PWR025"
+			(at 198.12 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 204.978 91.44 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5615,19 +6311,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x15"
-			(at 129.54 90.1699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x15_P2.54mm_Vertical"
-			(at 127 88.9 0)
+		(property "Footprint" ""
+			(at 201.93 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5638,7 +6323,86 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 127 88.9 0)
+			(at 201.93 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 201.93 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b6411851-52d9-4d27-b632-8103373c7805")
+		)
+		(instances
+			(project "TuksBaja Electrical System"
+				(path "/32101482-20ad-4a29-9fb3-a9077501af62"
+					(reference "#PWR025")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x15")
+		(at 146.05 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0b70c83a-fcf3-4c22-ae8c-01e6efbd72f4")
+		(property "Reference" "ESP_RIGHT1"
+			(at 148.59 87.6299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x15"
+			(at 148.59 90.1699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x15_P2.54mm_Vertical"
+			(at 146.05 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 146.05 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5649,7 +6413,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x15, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 127 88.9 0)
+			(at 146.05 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5872,7 +6636,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 240.03 138.43 270)
+		(at 246.38 124.46 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5882,7 +6646,7 @@
 		(dnp no)
 		(uuid "16e3695b-bd66-47a9-9eac-fecbda006ced")
 		(property "Reference" "#PWR011"
-			(at 236.22 138.43 0)
+			(at 242.57 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5893,7 +6657,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 243.078 138.43 90)
+			(at 249.428 124.46 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5904,7 +6668,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 240.03 138.43 0)
+			(at 246.38 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5915,7 +6679,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 240.03 138.43 0)
+			(at 246.38 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5926,7 +6690,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 240.03 138.43 0)
+			(at 246.38 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5981,7 +6745,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 97.4852 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -6062,7 +6826,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 126.746 172.974 90)
 			(hide yes)
 			(show_name no)
@@ -6112,7 +6876,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 165.1 40.64 0)
+		(at 240.03 129.54 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6121,9 +6885,90 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
+		(uuid "221dc4d6-7bee-4206-9b6f-a7c606dab1b2")
+		(property "Reference" "schmitt_decouple1"
+			(at 243.84 128.2699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 243.84 130.8099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 240.9952 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 240.03 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 240.03 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ef0520e8-475a-4aa7-8901-faf5e9e4fb81")
+		)
+		(pin "2"
+			(uuid "f16d5f38-ddf1-4d28-8b4a-0d545c6b0922")
+		)
+		(instances
+			(project "TuksBaja Electrical System"
+				(path "/32101482-20ad-4a29-9fb3-a9077501af62"
+					(reference "schmitt_decouple1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 165.1 40.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
 		(uuid "271ae0d8-a9d5-4402-aa46-efbe9e12c0fc")
 		(property "Reference" "Cin3"
-			(at 168.91 39.3699 0)
+			(at 168.402 41.148 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6133,8 +6978,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1u"
-			(at 168.91 41.9099 0)
+		(property "Value" "1u 100V"
+			(at 166.878 43.434 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6144,7 +6989,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 166.0652 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -6202,10 +7047,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "2a9eb22f-d79e-42b4-a2ec-8b4a17ed3403")
-		(property "Reference" "Rfbt"
-			(at 246.38 33.0199 0)
+		(property "Reference" "Rfbt1"
+			(at 245.872 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6215,8 +7059,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100k"
-			(at 246.38 35.5599 0)
+		(property "Value" "100k 1%"
+			(at 245.872 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6226,7 +7070,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 242.062 34.29 90)
 			(hide yes)
 			(show_name no)
@@ -6268,7 +7112,7 @@
 		(instances
 			(project "TuksBaja Electrical System"
 				(path "/32101482-20ad-4a29-9fb3-a9077501af62"
-					(reference "Rfbt")
+					(reference "Rfbt1")
 					(unit 1)
 				)
 			)
@@ -6306,7 +7150,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
 			(at 27.94 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -6387,7 +7231,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 83.566 172.974 90)
 			(hide yes)
 			(show_name no)
@@ -6458,7 +7302,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1u 100V X7R"
+		(property "Value" "47u 63V Elec"
 			(at 121.92 36.8299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6469,7 +7313,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:CP_Elec_10x10"
 			(at 119.0752 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -6512,6 +7356,84 @@
 			(project "TuksBaja Electrical System"
 				(path "/32101482-20ad-4a29-9fb3-a9077501af62"
 					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 201.93 88.9 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3f8b81bd-00a5-4cba-90ee-51395ca3d643")
+		(property "Reference" "#PWR024"
+			(at 198.12 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 204.978 88.9 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 201.93 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 201.93 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 201.93 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c74d284b-48b1-4ca4-a590-82d412add61d")
+		)
+		(instances
+			(project "TuksBaja Electrical System"
+				(path "/32101482-20ad-4a29-9fb3-a9077501af62"
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -6760,10 +7682,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "4f0e6bbd-eb7d-42d9-8f8b-1b27cda8e373")
-		(property "Reference" "Cinx"
-			(at 180.34 39.3699 0)
+		(property "Reference" "Cinx1"
+			(at 179.578 41.148 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6773,8 +7694,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
-			(at 180.34 41.9099 0)
+		(property "Value" "100n 100V"
+			(at 179.578 43.688 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6784,7 +7705,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 177.4952 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -6826,7 +7747,7 @@
 		(instances
 			(project "TuksBaja Electrical System"
 				(path "/32101482-20ad-4a29-9fb3-a9077501af62"
-					(reference "Cinx")
+					(reference "Cinx1")
 					(unit 1)
 				)
 			)
@@ -6919,10 +7840,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "50d86f6f-341a-4234-937f-0f73d2ebe9ae")
 		(property "Reference" "Cin1"
-			(at 146.05 39.3699 0)
+			(at 145.796 41.402 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6932,8 +7852,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1u"
-			(at 146.05 41.9099 0)
+		(property "Value" "1u 100V"
+			(at 143.764 43.942 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6943,7 +7863,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 143.2052 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -7080,7 +8000,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "52ef3d91-b24d-4513-8a28-0dc5cea98eb6")
-		(property "Reference" "Cout_LDO"
+		(property "Reference" "Cout_LDO1"
 			(at 68.58 88.8999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7102,7 +8022,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 65.7352 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -7144,7 +8064,7 @@
 		(instances
 			(project "TuksBaja Electrical System"
 				(path "/32101482-20ad-4a29-9fb3-a9077501af62"
-					(reference "Cout_LDO")
+					(reference "Cout_LDO1")
 					(unit 1)
 				)
 			)
@@ -7344,7 +8264,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SMB"
 			(at 66.04 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -7402,10 +8322,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "637a5ffb-5193-4d9d-997b-24ed06377d82")
 		(property "Reference" "Cout1"
-			(at 259.08 38.0999 0)
+			(at 258.064 38.608 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7415,8 +8334,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47u"
-			(at 259.08 40.6399 0)
+		(property "Value" "47u 16V"
+			(at 258.064 41.148 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7426,7 +8345,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
 			(at 256.2352 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -7486,7 +8405,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "659ac88d-38e4-404d-b635-adc909c4defa")
-		(property "Reference" "schmitt_inverter"
+		(property "Reference" "schmitt_inverter1"
 			(at 207.01 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7506,7 +8425,7 @@
 				)
 			)
 		)
-		(property "Footprint" "NS14"
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
 			(at 179.07 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -7586,7 +8505,7 @@
 		(instances
 			(project "TuksBaja Electrical System"
 				(path "/32101482-20ad-4a29-9fb3-a9077501af62"
-					(reference "schmitt_inverter")
+					(reference "schmitt_inverter1")
 					(unit 1)
 				)
 			)
@@ -7623,7 +8542,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 91.694 148.844 90)
 			(hide yes)
 			(show_name no)
@@ -7760,7 +8679,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "69e3a515-24c9-4d49-9c93-0131f06bc433")
-		(property "Reference" "Fuse"
+		(property "Reference" "Fuse1"
 			(at 45.72 22.86 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7780,7 +8699,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Fuse:Fuse_1812_4532Metric"
 			(at 45.72 30.988 90)
 			(hide yes)
 			(show_name no)
@@ -7822,7 +8741,7 @@
 		(instances
 			(project "TuksBaja Electrical System"
 				(path "/32101482-20ad-4a29-9fb3-a9077501af62"
-					(reference "Fuse")
+					(reference "Fuse1")
 					(unit 1)
 				)
 			)
@@ -7838,10 +8757,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "6face332-f506-4654-b86b-9b4ba7c3ec45")
-		(property "Reference" "Rfbb"
-			(at 246.38 44.4499 0)
+		(property "Reference" "Rfbb1"
+			(at 245.872 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7851,8 +8769,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "19.1k"
-			(at 246.38 46.9899 0)
+		(property "Value" "19.1k 1%"
+			(at 245.872 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7862,7 +8780,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 242.062 45.72 90)
 			(hide yes)
 			(show_name no)
@@ -7904,7 +8822,7 @@
 		(instances
 			(project "TuksBaja Electrical System"
 				(path "/32101482-20ad-4a29-9fb3-a9077501af62"
-					(reference "Rfbb")
+					(reference "Rfbb1")
 					(unit 1)
 				)
 			)
@@ -7942,7 +8860,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SMB"
 			(at 58.42 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -8023,7 +8941,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 97.4852 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -8072,6 +8990,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_US")
+		(at 134.62 85.09 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "75c4f5c1-a49b-4a57-8717-dfaddc2bb3cb")
+		(property "Reference" "R2"
+			(at 134.62 80.264 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "33"
+			(at 134.62 82.804 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 134.874 84.074 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 134.62 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 134.62 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a0eea937-e1eb-46a2-afb3-576f440f07f3")
+		)
+		(pin "2"
+			(uuid "d183ddba-700a-4d00-87cc-4e87e0571419")
+		)
+		(instances
+			(project "TuksBaja Electrical System"
+				(path "/32101482-20ad-4a29-9fb3-a9077501af62"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Buck Converter:LMR51625XDDCR")
 		(at 185.42 29.21 0)
 		(unit 1)
@@ -8083,7 +9080,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7724a3a0-89b8-443b-b9db-311c60200c9d")
-		(property "Reference" "buck"
+		(property "Reference" "buck1"
 			(at 200.66 19.05 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8103,7 +9100,7 @@
 				)
 			)
 		)
-		(property "Footprint" "DDC0006A-MFG"
+		(property "Footprint" "Package_TO_SOT_SMD:TSOT-23-6"
 			(at 185.42 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -8159,7 +9156,7 @@
 		(instances
 			(project "TuksBaja Electrical System"
 				(path "/32101482-20ad-4a29-9fb3-a9077501af62"
-					(reference "buck")
+					(reference "buck1")
 					(unit 1)
 				)
 			)
@@ -8198,7 +9195,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 126.746 143.764 90)
 			(hide yes)
 			(show_name no)
@@ -8437,7 +9434,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 91.694 178.054 90)
 			(hide yes)
 			(show_name no)
@@ -8518,7 +9515,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 83.566 143.764 90)
 			(hide yes)
 			(show_name no)
@@ -8578,7 +9575,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a190b5d2-0f4b-495f-8b75-5e83c952937b")
-		(property "Reference" "LDO"
+		(property "Reference" "LDO1"
 			(at 53.34 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8643,7 +9640,7 @@
 		(instances
 			(project "TuksBaja Electrical System"
 				(path "/32101482-20ad-4a29-9fb3-a9077501af62"
-					(reference "LDO")
+					(reference "LDO1")
 					(unit 1)
 				)
 			)
@@ -8836,7 +9833,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 134.874 148.844 90)
 			(hide yes)
 			(show_name no)
@@ -8962,6 +9959,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_US")
+		(at 134.62 71.12 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b865e5d4-c99e-4f8b-844d-65ad4c7da1ed")
+		(property "Reference" "R1"
+			(at 134.62 66.294 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "33"
+			(at 134.62 68.834 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 134.874 70.104 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 134.62 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 134.62 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "23ead8ed-2ace-4dac-b25c-0bade0b47a39")
+		)
+		(pin "2"
+			(uuid "6763a4ad-2a00-4c52-896f-018b439c2cb0")
+		)
+		(instances
+			(project "TuksBaja Electrical System"
+				(path "/32101482-20ad-4a29-9fb3-a9077501af62"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 153.67 40.64 0)
 		(unit 1)
@@ -8971,10 +10047,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "baaa60f2-51b3-4b2d-8592-2a9283355abb")
 		(property "Reference" "Cin2"
-			(at 157.48 39.3699 0)
+			(at 157.226 41.148 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8984,8 +10059,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1u"
-			(at 157.48 41.9099 0)
+		(property "Value" "1u 100V"
+			(at 155.448 43.688 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8995,7 +10070,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 154.6352 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -9352,7 +10427,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_Sunlord_SWPA6045S"
 			(at 234.95 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -9478,6 +10553,110 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector_Generic:Conn_02x05_Top_Bottom")
+		(at 190.5 93.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d6c69067-5967-44d2-9864-f2d995b1cf68")
+		(property "Reference" "LCD_Connector1"
+			(at 191.77 82.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_02x05_Top_Bottom"
+			(at 191.77 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_Molex:Molex_Micro-Fit_3.0_43045-1012_2x05_P3.00mm_Vertical"
+			(at 190.5 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.5 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, double row, 02x05, top/bottom pin numbering scheme (row 1: 1...pins_per_row, row2: pins_per_row+1 ... num_pins), script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 190.5 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "a372e3c2-a916-4abe-ad60-d8bcf4bcd47b")
+		)
+		(pin "4"
+			(uuid "6f5219fe-0768-4618-a392-f3b222d37a12")
+		)
+		(pin "5"
+			(uuid "b5bdcd09-c521-4aa2-aef4-2182d3acc654")
+		)
+		(pin "1"
+			(uuid "344ee149-e53d-413a-95ab-ca078f1efb79")
+		)
+		(pin "2"
+			(uuid "d5c5586e-c8d7-4471-b1fa-d63569ac5b1d")
+		)
+		(pin "6"
+			(uuid "fda54c03-9e8f-4e6a-ba0d-218140ccf87f")
+		)
+		(pin "7"
+			(uuid "1803db0b-9458-4136-bf2c-24e6739d2aa7")
+		)
+		(pin "8"
+			(uuid "245d2dc7-009b-4f05-9de9-bc90a63f817d")
+		)
+		(pin "10"
+			(uuid "1bab2f8d-d114-40a0-8cea-7cce6b04fdaf")
+		)
+		(pin "9"
+			(uuid "9d1ab320-156b-43b9-a58e-59cdb7f9c04b")
+		)
+		(instances
+			(project "TuksBaja Electrical System"
+				(path "/32101482-20ad-4a29-9fb3-a9077501af62"
+					(reference "LCD_Connector1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_US")
 		(at 134.62 179.07 90)
 		(unit 1)
@@ -9508,7 +10687,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 134.874 178.054 90)
 			(hide yes)
 			(show_name no)
@@ -9588,7 +10767,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_Sunlord_SWPA6045S"
 			(at 107.95 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -9747,7 +10926,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 140.6652 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -9805,10 +10984,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "e435bcea-4def-4834-8e89-bcabb51191a9")
 		(property "Reference" "Cout2"
-			(at 273.05 38.0999 0)
+			(at 272.288 38.608 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9818,8 +10996,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47u"
-			(at 273.05 40.6399 0)
+		(property "Value" "47u 16V"
+			(at 272.288 41.148 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9829,7 +11007,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
 			(at 270.2052 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -10228,7 +11406,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 98.7552 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -10271,6 +11449,83 @@
 			(project "TuksBaja Electrical System"
 				(path "/32101482-20ad-4a29-9fb3-a9077501af62"
 					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 240.03 134.62 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f4537249-664f-46b3-b90d-168081bb9b39")
+		(property "Reference" "#PWR023"
+			(at 240.03 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 240.03 138.684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 240.03 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 240.03 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 240.03 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6faad869-a64a-4ee8-90dc-cdf13429de1c")
+		)
+		(instances
+			(project "TuksBaja Electrical System"
+				(path "/32101482-20ad-4a29-9fb3-a9077501af62"
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -10371,7 +11626,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f99ea055-f49e-4b7b-9061-e662cc2c3a47")
-		(property "Reference" "Cin_LDO"
+		(property "Reference" "Cin_LDO1"
 			(at 38.1 88.8999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10393,7 +11648,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 35.2552 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -10435,7 +11690,7 @@
 		(instances
 			(project "TuksBaja Electrical System"
 				(path "/32101482-20ad-4a29-9fb3-a9077501af62"
-					(reference "Cin_LDO")
+					(reference "Cin_LDO1")
 					(unit 1)
 				)
 			)
@@ -10474,7 +11729,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 140.6652 158.75 0)
 			(hide yes)
 			(show_name no)
