@@ -670,7 +670,7 @@
         "uuid": "32101482-20ad-4a29-9fb3-a9077501af62"
       }
     ],
-    "used_designators": "#PWR1-7,BTM_L1,BTM_R1,BUCK_3-6,Battery_Terminal1,C1-4,Cin4,Cout1,D1-2,ESP_LEFT1,ESP_RIGHT1,F1,FL_WS1,FR_WS1,H1-2,IN_GND1-2,J1-5,L1-2,OUT_GND1-2,R1-2,RL_WS1,RR_WS1,TOP_L1-3,TOP_R1,U1,VIN1-2,VOUT1-2",
+    "used_designators": "#PWR1-22,BTM_L1,BTM_R1,BUCK_3-6,Battery_Terminal1,C1-6,Cin4,Cout1,D1-2,ESP_LEFT1,ESP_RIGHT1,F1,FL_WS1,FR_WS1,H1-2,IN_GND1-2,J1-5,L1-2,OUT_GND1-2,R1-11,RL_WS1,RR_WS1,TOP_L1-3,TOP_R1,U1,VIN1-2,VOUT1-2",
     "variants": []
   },
   "sheets": [

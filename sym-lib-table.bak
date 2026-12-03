@@ -1,4 +1,4 @@
 (sym_lib_table
 	(version 7)
-	(lib (name "Buck Converter") (type "KiCad") (uri "${KIPRJMOD}/libs/symbols/2026-07-12_23-58-07.kicad_sym") (options "") (descr ""))
+	(lib (name "Buck Converter") (type "KiCad") (uri "${KIPRJMOD}/libs/symbols/2026-12-03_11-36-03.kicad_sym") (options "") (descr ""))
 )
