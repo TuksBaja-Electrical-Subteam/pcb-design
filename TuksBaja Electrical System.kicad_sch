@@ -3680,7 +3680,7 @@
 	)
 	(text "Display Connector"
 		(exclude_from_sim no)
-		(at 191.516 79.248 0)
+		(at 191.516 78.232 0)
 		(effects
 			(font
 				(size 1.27 1.27)
